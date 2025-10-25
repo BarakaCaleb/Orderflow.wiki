@@ -1,0 +1,1 @@
+How Go & Django interact, API contracts
